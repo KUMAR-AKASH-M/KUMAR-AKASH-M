@@ -27,7 +27,7 @@
 <!-- <img align="right" height="400" src="https://github.com/mayankchaudhary26/Cool-Readme-ideas/blob/master/data/octocat/spidertocat.png"  /> -->
 <img align="right" height="400" src="https://media.tenor.com/fOD0TBLKQg8AAAAi/spider-man-no-way-home-marvel-studios.gif"  />
 
-- 🌱 I’m currently learning **DSA and Web Development**
+- 🌱 I’m currently contributing to **JupyterLab** and preparing for **GSoC 2027**
 
 - 📫 How to reach me **kumaraakash.mishra@gmail.com**
 
